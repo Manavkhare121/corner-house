@@ -3,9 +3,9 @@ import {createRoot} from 'react-dom/client';
 import './style.css';
 
 const links = [
-  ['Google', import.meta.env.VITE_GOOGLE_URL || 'https://www.google.com/maps/search/Corner+House+Mens+Wear'],
-  ['Instagram', import.meta.env.VITE_INSTAGRAM_URL || 'https://www.instagram.com/'],
-  ['WhatsApp', import.meta.env.VITE_WHATSAPP_URL || 'https://www.whatsapp.com/']
+  ['Google', import.meta.env.VITE_GOOGLE_URL || 'https://search.google.com/local/writereview?placeid=ChIJpbUN0kpDfDkRIXTXQTN-qLg'],
+  ['Instagram', import.meta.env.VITE_INSTAGRAM_URL || 'https://www.instagram.com/_corner_house_/?hl=en'],
+  ['WhatsApp', import.meta.env.VITE_WHATSAPP_URL || 'https://wa.me/917400831828']
 ];
 
 function Garment({kind}) {
