@@ -5,7 +5,7 @@ import './style.css';
 const links = [
   ['Google', import.meta.env.VITE_GOOGLE_URL || 'https://search.google.com/local/writereview?placeid=ChIJpbUN0kpDfDkRIXTXQTN-qLg'],
   ['Instagram', import.meta.env.VITE_INSTAGRAM_URL || 'https://www.instagram.com/_corner_house_/?hl=en'],
-  ['WhatsApp', import.meta.env.VITE_WHATSAPP_URL || 'https://wa.me/917400831828']
+  ['WhatsApp', import.meta.env.VITE_WHATSAPP_URL || 'https://chat.whatsapp.com/BhbsE8iNs4Q8GmO8pO7fxK?s=sh&p=a&iam=2']
 ];
 
 function Garment({kind}) {
